@@ -43,7 +43,7 @@ jobs:
         run: |
           cd backend
           python -m pip install --upgrade pip
-          pip install fastapi uvicorn sqlalchemy psycopg2-binary pytest httpx pydantic-settings python-dotenv pytest httpx pydantic-settings python-dotenv
+          pip install fastapi uvicorn sqlalchemy psycopg2-binary pytest httpx pydantic-settings python-dotenv
 
       - name: Run all tests
         run: |
