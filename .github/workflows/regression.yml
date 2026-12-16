@@ -48,4 +48,4 @@ jobs:
       - name: Run regression test
         run: |
           cd backend
-          PYTHONPATH=src pytest tests/test_user.py -v
+          PYTHONPATH=src python -m pytest tests/test_user.py -v
