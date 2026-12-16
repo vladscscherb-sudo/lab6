@@ -7,8 +7,7 @@ from sqlalchemy.orm import sessionmaker, Session
 from user_backend.settings import settings
 
 engine = create_engine(
-    "{}://{}:{}@{}:{}/{}".format(
-        "postgresql",
+    "postgresql+psycopg2://{}:{}@{}:{}/{}".format(
         settings.DB_USER,
         settings.DB_PASSWORD,
         settings.DB_ADDR,
